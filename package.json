@@ -1,0 +1,14 @@
+{
+  "name": "nxl-problem",
+  "module": "src/demo.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "demo": "bun run src/demo.ts",
+    "coordinator": "bun run src/coordinator.ts",
+    "node": "bun run src/node.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
